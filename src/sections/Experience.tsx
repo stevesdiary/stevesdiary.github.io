@@ -22,12 +22,17 @@ const experiences: ExperienceEntry[] = [
     location: "Lagos, Nigeria",
     period: "Apr 2025 — Present",
     highlights: [
+      "Built foreign-currency (FCY) transfers on the Cus360 platform, with a maker-checker approval flow and role-based access control so no single user can initiate and approve the same transfer.",
+      "Built E-cashier on Tranzlite, a payment service for government dues that handles three payer types: government workers, taxpayers, and agencies paying into the government account.",
       "Automated Diaspora Mortgage loan application process with a cross-functional team, reducing processing time by 90% and improving digital inclusion for diaspora customers.",
       "Engineered a secure Anonymous Feedback Portal enabling confidential staff submissions with real-time issue tracking and resolution workflows.",
       "Integrated multiple merchant APIs for ProviBill electricity payment service with failover mechanisms, eliminating downtime and increasing customer satisfaction by 20%.",
+      "Built a POS terminal dashboard for monitoring and resolving terminal issues, with performance analytics and role-based access.",
+      "Built an RM reassignment portal for moving customer accounts between relationship managers, with maker-checker approval and RBAC.",
       "Built scalable Onboarding Portal API automating staff enrollment across multiple services, cutting onboarding time by 90% with secure bulk data processing.",
+      "Built the vendor Collection Portal API, letting vendors plug third-party payment services into the bank's collections flow.",
     ],
-    tags: ["Node.js", "TypeScript", "Express.js", "MicrosoftSQL", "REST APIs", "JWT", "PGP", "ProcessMaker"],
+    tags: ["Node.js", "TypeScript", "Express.js", "MicrosoftSQL", "MySQL", "REST APIs", "JWT", "PGP", "RBAC", "ProcessMaker"],
   },
   {
     role: "Backend Software Engineer",
